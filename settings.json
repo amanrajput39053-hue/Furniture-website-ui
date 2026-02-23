@@ -1,0 +1,47 @@
+{
+  "liveServer.settings.donotShowInfoMsg": true,
+  "files.autoSave": "afterDelay",
+  "terminal.integrated.sendKeybindingsToShell": true,
+  "workbench.editor.empty.hint": "hidden",
+  "workbench.iconTheme": "vscode-icons",
+  "editor.formatOnSave": true,
+  "workbench.startupEditor": "none",
+  "[html]": {
+    "editor.defaultFormatter": "vscode.html-language-features"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+  },
+  "background.renderContentAboveBackground": true,
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "diffEditor.maxComputationTime": 0,
+  "background.fullscreen": {
+
+    "images": ["https://i.pinimg.com/736x/5f/1c/d1/5f1cd1bc773ddd42df08972b4ef17576.jpg"],
+    "opacity": 0.1,
+    "size": "cover",
+    "position": "center",
+    "interval": 0,
+    "random": false
+  },
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "cursorcode.prompt": "add icon in rotation orbit react html css tailwindcss javascript git github",
+  "tabnine.experimentalAutoImports": true,
+  "lyzo-ai.isAdmin": false,
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+    "javascriptreact": true
+  },
+  "github.copilot.chat.agent.autoFix": true,
+  "github.copilot.inlineSuggest.enable": true,
+  "tabnine.cloudHost": "https://console.tabnine.com",
+  "editor.inlineSuggest.suppressSuggestions": false,
+  "emmet.useInlineCompletions": true,
+  "gitlens.ai.model": "vscode",
+  "gitlens.ai.vscode.model": "copilot:gpt-4.1"
+}
